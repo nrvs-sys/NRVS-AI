@@ -1,5 +1,5 @@
 # NRVS Framework
-The [NRVS Framework]((https://github.com/nrvs-sys/NRVS-Framework)) is a game framework created & maintained by [Nervous Systems](https://nervous-systems.com/). 
+The [NRVS Framework](https://github.com/nrvs-sys/NRVS-Framework) is a game framework created & maintained by [Nervous Systems](https://nervous-systems.com/). 
 
 Originally created during the development of [VEX MAGE](https://vexmage.com/).
 
