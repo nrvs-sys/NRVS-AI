@@ -1,0 +1,22 @@
+{
+    "name": "NRVS.AI.EntityBehavior.Runtime",
+    "rootNamespace": "NRVS.AI.EntityBehavior",
+    "references": [
+        "GUID:a5d24416947991344b07fcfb8bdcb19d",
+        "GUID:ead118b427c67984ea6f5e87c6003204",
+        "GUID:437b2184bacff1240898755753882399",
+        "GUID:7c88a4a7926ee5145ad2dfa06f454c67",
+        "GUID:776d03a35f1b52c4a9aed9f56d7b4229",
+        "GUID:29492541a59d04a81b47a7f225e8a22d",
+        "GUID:14165214884ae4a619bfb290f28194a7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
